@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VocabBox – Thẻ từ vựng</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1>VocabBox</h1>
+    <button id="add-btn" class="primary">+ Thêm từ</button>
+    <button id="undo-btn" hidden>↶ Hoàn tác xóa</button>
+    <button id="theme-btn" type="button">🌙 Tối</button>
+    <button id="reset-btn">Khôi phục dữ liệu gốc</button>
+  </header>
+
+  <section class="stats">
+    <p><strong id="stat-total">0</strong>Tổng số từ</p>
+    <p><strong id="stat-fav">0</strong>Yêu thích</p>
+    <p><strong id="stat-quick">0</strong>Ôn ≤ 30 phút</p>
+    <p><strong id="stat-avg">0</strong>Thời gian ôn TB</p>
+  </section>
+
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Tìm theo từ hoặc nghĩa ( / )" aria-label="Tìm kiếm">
+    <div id="chips">
+      <button class="chip active" data-pos="all">Tất cả</button>
+      <button class="chip" data-pos="Danh từ">Danh từ</button>
+      <button class="chip" data-pos="Động từ">Động từ</button>
+      <button class="chip" data-pos="Tính từ">Tính từ</button>
+      <button class="chip" data-pos="Khác">Khác</button>
+    </div>
+    <select id="difficulty" aria-label="Độ khó"><option value="all">Mọi độ khó</option><option>Dễ</option><option>Vừa</option><option>Khó</option></select>
+    <select id="sort" aria-label="Sắp xếp"><option value="new">Mới thêm</option><option value="name">Từ A → Z</option><option value="time">Ôn nhanh nhất</option></select>
+    <label><input id="fav-only" type="checkbox"> Chỉ từ yêu thích</label>
+  </section>
+
+  <div id="state" class="state" hidden></div>
+  <section id="grid" class="grid" aria-live="polite"></section>
+
+  <section class="api">
+    <h2>Tra từ điển Anh – Anh</h2>
+    <form id="api-form"><input id="api-input" placeholder="Ví dụ: hello" aria-label="Từ cần tra"><button class="primary">Tìm</button></form>
+    <div id="api-results" class="grid"></div>
+  </section>
+</main>
+
+<dialog id="detail"><div id="detail-body"></div><button data-close>Đóng</button></dialog>
+
+<dialog id="editor">
+  <form id="word-form" novalidate>
+    <h2 id="form-title">Thêm từ</h2>
+    <input type="hidden" name="id">
+    <label>Từ vựng<input name="word"><small data-error="word"></small></label>
+    <label>Từ loại<select name="category"><option value="">-- Chọn --</option><option>Danh từ</option><option>Động từ</option><option>Tính từ</option><option>Khác</option></select><small data-error="category"></small></label>
+    <label>Chủ đề<select name="topic"><option value="">-- Chọn --</option><option>Đời sống</option><option>Học tập</option><option>Du lịch</option><option>Công việc</option><option>Khác</option></select><small data-error="topic"></small></label>
+    <label>Thời gian ôn (phút)<input name="time" type="number"><small data-error="time"></small></label>
+    <label>Độ khó<select name="difficulty"><option>Dễ</option><option>Vừa</option><option>Khó</option></select></label>
+    <label>Mức ghi nhớ: <output id="level-out">5</output>/10<input name="level" type="range" min="1" max="10" value="5"></label>
+    <label>Nghĩa / ví dụ (mỗi dòng một ý)<textarea name="meanings" rows="4"></textarea><small data-error="meanings"></small></label>
+    <button class="primary">Lưu</button> <button type="button" data-close>Hủy</button>
+  </form>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
