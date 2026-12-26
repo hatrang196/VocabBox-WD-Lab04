@@ -1,0 +1,13 @@
+[
+  {"id": 1, "word": "abundant", "category": "Tính từ", "topic": "Học tập", "time": 15, "difficulty": "Vừa", "level": 5, "favorite": true, "meanings": ["dồi dào, phong phú"]},
+  {"id": 2, "word": "commute", "category": "Động từ", "topic": "Công việc", "time": 10, "difficulty": "Dễ", "level": 5, "favorite": false, "meanings": ["đi làm hằng ngày"]},
+  {"id": 3, "word": "itinerary", "category": "Danh từ", "topic": "Du lịch", "time": 25, "difficulty": "Vừa", "level": 5, "favorite": false, "meanings": ["lịch trình chuyến đi"]},
+  {"id": 4, "word": "resilient", "category": "Tính từ", "topic": "Đời sống", "time": 30, "difficulty": "Khó", "level": 5, "favorite": false, "meanings": ["kiên cường, mau phục hồi"]},
+  {"id": 5, "word": "deadline", "category": "Danh từ", "topic": "Công việc", "time": 5, "difficulty": "Dễ", "level": 5, "favorite": true, "meanings": ["hạn chót"]},
+  {"id": 6, "word": "analyze", "category": "Động từ", "topic": "Học tập", "time": 20, "difficulty": "Vừa", "level": 5, "favorite": false, "meanings": ["phân tích"]},
+  {"id": 7, "word": "accommodation", "category": "Danh từ", "topic": "Du lịch", "time": 40, "difficulty": "Khó", "level": 5, "favorite": false, "meanings": ["chỗ ở"]},
+  {"id": 8, "word": "grocery", "category": "Danh từ", "topic": "Đời sống", "time": 10, "difficulty": "Dễ", "level": 5, "favorite": false, "meanings": ["hàng tạp hóa"]},
+  {"id": 9, "word": "hypothesis", "category": "Danh từ", "topic": "Học tập", "time": 45, "difficulty": "Khó", "level": 5, "favorite": true, "meanings": ["giả thuyết"]},
+  {"id": 10, "word": "negotiate", "category": "Động từ", "topic": "Công việc", "time": 35, "difficulty": "Vừa", "level": 5, "favorite": false, "meanings": ["đàm phán, thương lượng"]},
+  {"id": 11, "word": "nevertheless", "category": "Khác", "topic": "Học tập", "time": 15, "difficulty": "Vừa", "level": 5, "favorite": false, "meanings": ["tuy nhiên"]}
+]
